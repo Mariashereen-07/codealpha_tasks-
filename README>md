@@ -1,0 +1,35 @@
+CodeAlpha Java Programming Internship
+
+Welcome to my GitHub repository!
+
+This repository contains the three projects I completed as part of my Java Programming Internship at CodeAlpha.
+
+Projects
+
+1. Student Grade Tracker
+
+- Manages student marks.
+- Calculates total and grades.
+- Displays student results.
+
+2. AI Chatbot
+
+- Developed using Java Swing.
+- Provides responses to user questions.
+- Simple graphical user interface.
+
+3. Stock Trading Platform
+
+- Simulates a stock trading environment.
+- Displays stock prices.
+- Supports buying and selling stocks.
+- Tracks portfolio and account balance.
+- Maintains transaction details.
+
+Technologies Used
+
+- Java
+- Java Swing
+- Object-Oriented Programming (OOP)
+- VS Code
+
